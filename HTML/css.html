@@ -1,0 +1,146 @@
+<!-- selector  {property : value; }
+h1 {color : blue;}  -->
+
+<!-- embed -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+    <!-- <link rel="stylesheet" href=""> _____ yang ini buat nyambungin ke file external masukkin di x, href="x" -->
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 35px;
+            text-align: justify;
+            text-indent: 50px;
+            letter-spacing: 2px;
+            word-spacing: 4px;
+            background-color: bisque;
+            background-image: url(foto.png);
+            background-repeat: no-repeat;
+            background-size: 500px;
+            background-position:top;
+            
+            
+        }
+        h1{
+            color:aqua;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 100px;
+            text-decoration: underline;
+            text-transform: uppercase;
+            
+        }
+        a{
+            text-decoration: none;
+            color: blueviolet;
+        }
+        /* contoh embed */
+    </style>
+    <style>
+        h2{
+            color: blue;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        h4{
+            font-size: 45px;
+            font-weight: 1000;
+            font-variant: small-caps;
+            font-style: oblique;
+            line-height: normal;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: aqua;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Helllo</h1> 
+    <!-- contoh inline -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci aliquid voluptatem nulla ratione, praesentium repudiandae, fuga nobis, eligendi architecto dolorem at explicabo veritatis est quidem? Unde nostrum esse explicabo sunt!</p>
+    <br>
+    <a href="#">klik disini</a>
+    <br><br><br><br><br><br>
+    <!--   tipenya ada font-family, size, weight (ketebalan), variant (ubah font jadi smallcaps), style(ngubah jadi italic), height(spasi antarbaris) -->
+    <h2>Helllo</h2> 
+    <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci aliquid voluptatem nulla ratione, praesentium repudiandae, fuga nobis, eligendi architecto dolorem at explicabo veritatis est quidem? Unde nostrum esse explicabo sunt!</h4>
+    <br><br><br><br><br>
+    
+    <ol>
+        <li><a href="#">link 1</a></li>
+        <li><a href="#">link 2</a></li>
+        <li><a href="#">link 3</a></li>
+        <li><a href="#">link 4</a></li>
+        <li><a href="#">link 5</a></li>
+    </ol>
+    <ul>
+        <li><a href="#">link 1</a></li>
+        <li><a href="#">link 2</a></li>
+        <li><a href="#">link 3</a></li>
+        <li><a href="#">link 4</a></li>
+        <li><a href="#">link 5</a></li>
+    </ul>
+    <style>
+        ol li a{
+            color:aqua
+        }
+        ul li a{
+            color: red;
+        }
+    </style>
+    <br><br><br><br><br>
+    <p id="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis assumenda odit maiores quas doloribus unde hic et, ducimus asperiores! Dolorum velit iste maxime ab at amet accusantium odio error atque. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae asperiores esse eos, dolor maxime, nam reprehenderit delectus eveniet ipsam deleniti sequi consectetur, aperiam harum architecto! Non adipisci voluptate quasi laborum.</p>
+
+    <p class="p2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit adipisci consequuntur officia, sunt similique dolor esse officiis, soluta ullam vero commodi voluptates impedit provident temporibus distinctio, autem necessitatibus non quasi!</p>
+
+    <!-- bisa pake first-of-type dan last-of-type dalam style buat milih elemen pertama atau terakhir -->
+    <style>
+        #p1{
+            color: blue;
+        }
+        .p2{
+            color: green;
+        }
+        /* klo buat id pake #, klo buat class pake . */
+    </style>
+<br><br><br><br><br><br>
+<a href="#" class="Hello">Hello World</a>
+<style>
+    .Hello:hover{
+        color: red;
+    }
+    .Hello:active{
+        font-style: italic;
+        color: cyan;
+    }
+    .Hello:visited{
+        color: white;
+    }
+</style>
+<ul>
+    <li><a href="#">link 1</a></li>
+        <li><a href="#">link 2</a></li>
+        <li><a href="#">link 3</a></li>
+        <li><a href="#">link 4</a></li>
+        <li><a href="#">link 5</a></li>
+        <li><a href="#">link 6</a></li>
+        <li><a href="#">link 7</a></li>
+        <li><a href="#">link 8</a></li>
+        <li><a href="#">link 9</a></li>
+        <li><a href="#">link 10</a></li>
+</ul>
+<style>
+    li:first-child a {
+        color: green;
+    }
+    li:last-child a {
+        color: green;
+    }
+    li:nth-child(5) a {
+        color: green;
+        /* nth-child(2n) pake angka + n buat kelipatan */
+    }
+</style>
+<!-- klo dalam style trus dalam body{} maka semua yang ada dalam codingan body ini akan keubah kecuali link klo link mo diubah juga pake a{color:inherit} -->
+ <!-- ada juga specify urutannya inline, id, class, element | klo id depannya # klo class depannya . jadi klo mau ada 22nya maka ul#Makanan li.favorit -->
+</body>
+</html>
